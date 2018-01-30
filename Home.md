@@ -1,1 +1,1 @@
-Welcome to the Botmother-Docs wiki!
+Welcome to the Botmother Docs!

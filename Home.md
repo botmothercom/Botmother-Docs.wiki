@@ -1,1 +1,1 @@
-Welcome to the Botmother Docs!
+Добро пожаловать в документацию Botmother!
